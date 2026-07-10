@@ -1,0 +1,24 @@
+name: CI pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+        - name: Checkout code
+          uses: actions/checkout@v3
+
+        - name: Set up environment
+          run: echo "Setting up build environment.."
+        
+        - name: Run build step
+          run: echo "Building the project.."
+
+        - name: Run tests
+          run: echo "Running tests.."

@@ -1,0 +1,19 @@
+{
+  "name": "devops-training-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app for DevOps training projects",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/server.test.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
